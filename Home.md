@@ -46,7 +46,7 @@ while (a < 10) {
 return $""The result is {b[""c""]}."";
 ";
         string result = Parser.Evaluate(script, 1, 0, 2);
-        Console.PrintLine(result); // will print "The result is -103."
+        Console.WriteLine(result); // will print "The result is -103."
     }
 }
 ```
